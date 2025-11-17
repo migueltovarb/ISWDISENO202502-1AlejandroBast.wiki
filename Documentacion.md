@@ -1,6 +1,6 @@
 # 1. Levantamiento de Requisitos SuitYa!
 
-## Requisitos Funcionales
+### Requisitos Funcionales
 | ID    | Nombre | Descripción                                                                                          |
 |-------|---------------------------------------|------------------------------------------------------------------------------------------------------|
 | RF01  | Registro de cliente                   | El sistema debe permitir que un usuario se registre proporcionando, como mínimo, nombre, email y contraseña. |
@@ -20,7 +20,7 @@
 | RF15  | Gestión básica de usuarios (admin)    | El sistema debe permitir a un administrador consultar el listado de usuarios clientes y sus datos básicos. |
 | RF16  | Control de roles                      | El sistema debe diferenciar roles de usuario (por ejemplo, CLIENTE y ADMIN) para restringir el acceso a las funciones de administración. |
 
-## Requisitos No Funcionales
+### Requisitos No Funcionales
 | ID     | Nombre corto                      | Descripción                                                                                                      |
 |--------|-----------------------------------|------------------------------------------------------------------------------------------------------------------|
 | RNF01  | Disponibilidad del sistema        | El sistema debe estar disponible al menos el 99% del tiempo, salvo ventanas de mantenimiento planificadas.      |
@@ -208,12 +208,6 @@
 | **Ambiente**          | Entorno de desarrollo y pruebas.                                                                                 | |
 | **Respuesta**         | El desarrollador puede localizar y modificar la lógica correspondiente en una o pocas clases, desplegar la nueva versión y mantener el resto del sistema sin cambios. | |
 | **Medida de Respuesta** | El tiempo medio para implementar y desplegar cambios menores en reglas de negocio es ≤ 1 jornada de trabajo.  | |
-
-
-
-
-
-
 
 
 
