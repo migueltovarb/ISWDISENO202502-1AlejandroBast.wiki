@@ -138,7 +138,76 @@
 
 
 # 3. Escenarios de Calidad
+### EC01 – Disponibilidad
 
+| ID: EC01 | Calidad: Disponibilidad | Versión: 1.0 |
+|----------|-------------------------|--------------|
+| **Fuente**            | Usuario o sistema externo                                                                                         | |
+| **Estímulo**          | Intento de acceso al sistema durante horario no laboral o en ventana de mantenimiento programado.                 | |
+| **Artefacto**         | Servidor de aplicación / API de SuitYa!                                                                           | |
+| **Ambiente**          | Operación normal o mantenimiento programado.                                                                      | |
+| **Respuesta**         | Mostrar mensaje de mantenimiento e indicar tiempo estimado de restablecimiento; restaurar el servicio automáticamente al finalizar. | |
+| **Medida de Respuesta** | 99.5% de disponibilidad mensual medida mediante monitoreo del sistema.                                          | |
+
+
+### EC02 – Rendimiento
+
+| ID: EC02 | Calidad: Rendimiento | Versión: 1.0 |
+|----------|----------------------|--------------|
+| **Fuente**            | Múltiples clientes concurrentes (usuarios finales y administradores).                                             | |
+| **Estímulo**          | Búsqueda de habitaciones disponibles y consulta de reservas de forma simultánea por varios usuarios.             | |
+| **Artefacto**         | API REST de SuitYa! y base de datos MongoDB Atlas.                                                                | |
+| **Ambiente**          | Carga normal de operación (hasta N usuarios concurrentes según capacidad definida del sistema).                   | |
+| **Respuesta**         | El sistema procesa las solicitudes y devuelve la información solicitada (listado de habitaciones, reservas, etc.). | |
+| **Medida de Respuesta** | El 95% de las peticiones HTTP se atienden en ≤ 3 segundos bajo carga normal.                                     | |
+
+
+### EC03 – Seguridad / Protección de datos
+
+| ID: EC03 | Calidad: Seguridad | Versión: 1.0 |
+|----------|--------------------|--------------|
+| **Fuente**            | Usuario legítimo o atacante externo.                                                                              | |
+| **Estímulo**          | Intento de inicio de sesión y acceso a recursos protegidos (reservas, datos de clientes, panel admin).           | |
+| **Artefacto**         | Módulo de autenticación y autorización de SuitYa!                                                                 | |
+| **Ambiente**          | Operación normal, tráfico a través de la web pública.                                                             | |
+| **Respuesta**         | Solo usuarios autenticados pueden acceder a recursos privados; se restringe el acceso según rol (CLIENTE/ADMIN) y se bloquea el acceso con credenciales inválidas. | |
+| **Medida de Respuesta** | 0 accesos no autorizados registrados a recursos protegidos; 100% de contraseñas almacenadas como hash seguro. | |
+
+
+### EC04 – Usabilidad
+
+| ID: EC04 | Calidad: Usabilidad | Versión: 1.0 |
+|----------|---------------------|--------------|
+| **Fuente**            | Nuevo cliente sin capacitación previa.                                                                           | |
+| **Estímulo**          | Acceso a la aplicación para realizar una reserva por primera vez.                                                | |
+| **Artefacto**         | Interfaz web de SuitYa! (frontend React).                                                                        | |
+| **Ambiente**          | Navegador web de escritorio o móvil, operación normal.                                                            | |
+| **Respuesta**         | El usuario puede registrarse, buscar una habitación, ver detalles y crear una reserva siguiendo el flujo guiado de la interfaz. | |
+| **Medida de Respuesta** | Al menos el 80% de usuarios de prueba logra completar una reserva sin ayuda adicional en menos de 5 minutos.   | |
+
+
+### EC05 – Registro de actividades (Logs)
+
+| ID: EC05 | Calidad: Mantenibilidad / Auditoría | Versión: 1.0 |
+|----------|--------------------------------------|--------------|
+| **Fuente**            | Sistema interno, administrador o desarrollador.                                                                  | |
+| **Estímulo**          | Ocurre un error en el sistema o se realiza una operación crítica (login, cambio de estado de reserva, etc.).    | |
+| **Artefacto**         | Módulo de logging y monitoreo de SuitYa!                                                                         | |
+| **Ambiente**          | Operación normal o situación de fallo controlado.                                                                | |
+| **Respuesta**         | El sistema registra el evento con fecha, usuario implicado (si aplica), tipo de operación y descripción del error/acción. | |
+| **Medida de Respuesta** | El 100% de los errores críticos y cambios de estado de reservas quedan registrados en los logs del sistema.    | |
+
+
+### EC06 – Mantenibilidad
+
+| ID: EC06 | Calidad: Mantenibilidad | Versión: 1.0 |
+|----------|-------------------------|--------------|
+| **Fuente**            | Desarrollador del sistema.                                                                                       | |
+| **Estímulo**          | Solicitud de cambio en una regla de negocio (por ejemplo, cambio en la política de cancelación).                | |
+| **Artefacto**         | Código del backend (servicios y controladores de SuitYa!).                                                       | |
+| **Ambiente**          | Entorno de desarrollo y pruebas.                                                                                 | |
+| **Respuesta**         | El desarrollador puede localizar y modificar la lógica correspondiente en una o pocas clases, desplegar la nueva versión y mantener el resto del sistema sin cambios. | |
+| **Medida de Respuesta** | El tiempo medio para implementar y desplegar cambios menores en reglas de negocio es ≤ 1 jornada de trabajo.  | |
 
 
 
