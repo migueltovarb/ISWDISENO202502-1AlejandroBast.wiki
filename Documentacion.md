@@ -210,5 +210,12 @@
 | **Medida de Respuesta** | El tiempo medio para implementar y desplegar cambios menores en reglas de negocio es ≤ 1 jornada de trabajo.  | |
 
 
-
 # 4. Mockups - Historias de Usuario
+### HU001
+### HU002
+### HU003
+### HU004
+### HU005
+### HU006
+### HU007
+### HU008
