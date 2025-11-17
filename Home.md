@@ -1,7 +1,7 @@
 <h1 align="center">SuitYa! – Sistema de Reservas para un Hotel</h1>
 
 <p align="center">
-  <img width="600" height="600" alt="hoteles" src="https://github.com/user-attachments/assets/2b1e0b9e-2c87-40ad-91e5-0f5500b90153" />
+  <img width="400" height="400" alt="hoteles" src="https://github.com/user-attachments/assets/2b1e0b9e-2c87-40ad-91e5-0f5500b90153" />
 </p>
 
 ## 1. Visión general del proyecto
