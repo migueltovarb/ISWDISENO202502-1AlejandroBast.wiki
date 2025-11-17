@@ -33,10 +33,119 @@
 | RNF11  | Registro de actividades (logs)    | El sistema debe registrar eventos relevantes (errores, intentos de acceso, operaciones críticas) para auditoría y diagnóstico. |
 
 
-# Historias de Usuario
+# 2. Historias de Usuario
+### HU001 – Autenticación y roles
+
+| Campo                | Detalle                                                                                                                                      |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Identificador        | HU001                                                                                                                                        |
+| Título               | Autenticación y roles                                                                                                                        |
+| Descripción          | Como usuario o administrador, quiero iniciar sesión con mi correo y contraseña para acceder al sistema de forma segura.                      |
+| Criterios de aceptación | - El sistema permite login con correo y contraseña. <br> - Solo usuarios registrados pueden acceder. <br> - Muestra mensaje de error si las credenciales son incorrectas. <br> - El sistema mantiene la sesión activa mientras el usuario navega por la aplicación. |
+| Mockup               | HU001                                                                                                                                        |
+| Autor                | AlejandroBast                                                                                                                                |
+
+---
+
+### HU002 – Registro de cliente
+
+| Campo                | Detalle                                                                                                                                      |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Identificador        | HU002                                                                                                                                        |
+| Título               | Registro de cliente                                                                                                                          |
+| Descripción          | Como cliente, quiero registrarme en el sistema proporcionando mis datos básicos para poder realizar y gestionar mis reservas.                |
+| Criterios de aceptación | - El sistema solicita al menos nombre, correo y contraseña. <br> - El sistema valida que el correo no esté ya registrado. <br> - La contraseña se guarda de forma segura (no en texto plano). <br> - Tras registrarme, puedo iniciar sesión con las nuevas credenciales. |
+| Mockup               | HU002                                                                                                                                        |
+| Autor                | AlejandroBast                                                                                                                                |
+
+---
+
+### HU003 – Búsqueda de habitaciones disponibles
+
+| Campo                | Detalle                                                                                                                                      |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Identificador        | HU003                                                                                                                                        |
+| Título               | Búsqueda de habitaciones                                                                                                                     |
+| Descripción          | Como cliente, quiero buscar habitaciones indicando fechas y número de huéspedes para ver solo las opciones disponibles para mi estancia.     |
+| Criterios de aceptación | - El sistema permite introducir fecha de entrada, fecha de salida y número de huéspedes. <br> - Solo se muestran habitaciones disponibles en ese rango de fechas. <br> - Si no hay disponibilidad, el sistema muestra un mensaje informativo. <br> - El sistema permite modificar los filtros sin recargar toda la página. |
+| Mockup               | HU003                                                                                                                                        |
+| Autor                | AlejandroBast                                                                                                                                |
+
+---
+
+### HU004 – Visualizar detalle de habitación
+
+| Campo                | Detalle                                                                                                                                      |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Identificador        | HU004                                                                                                                                        |
+| Título               | Detalle de habitación                                                                                                                        |
+| Descripción          | Como cliente, quiero ver el detalle de una habitación seleccionada para conocer sus características antes de reservar.                       |
+| Criterios de aceptación | - El sistema muestra nombre/tipo de habitación, precio por noche, capacidad y descripción. <br> - Se visualizan los servicios principales (wifi, desayuno, etc.). <br> - Se muestra el rango de fechas seleccionado y el número de noches. <br> - Desde esta vista puedo iniciar el proceso de reserva de la habitación. |
+| Mockup               | HU004                                                                                                                                        |
+| Autor                | AlejandroBast                                                                                                                                |
+
+---
+
+### HU005 – Crear reserva
+
+| Campo                | Detalle                                                                                                                                      |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Identificador        | HU005                                                                                                                                        |
+| Título               | Crear reserva                                                                                                                                |
+| Descripción          | Como cliente autenticado, quiero crear una reserva seleccionando habitación y fechas para asegurar mi estancia en el hotel.                 |
+| Criterios de aceptación | - Solo usuarios autenticados pueden completar una reserva. <br> - El sistema valida disponibilidad antes de confirmar la reserva. <br> - Se calcula y muestra el precio total de la reserva antes de confirmar. <br> - Tras confirmar, la reserva queda registrada con estado “Pendiente” o “Confirmada” y se muestra un resumen al usuario. |
+| Mockup               | HU005                                                                                                                                        |
+| Autor                | AlejandroBast                                                                                                                                |
+
+---
+
+### HU006 – Gestionar mis reservas
+
+| Campo                | Detalle                                                                                                                                      |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Identificador        | HU006                                                                                                                                        |
+| Título               | Gestión de reservas del cliente                                                                                                              |
+| Descripción          | Como cliente autenticado, quiero ver y gestionar mis reservas para conocer su estado y cancelarlas si es necesario.                         |
+| Criterios de aceptación | - El sistema muestra un listado de las reservas del cliente actual. <br> - Cada reserva muestra fechas, habitación, importe y estado. <br> - El cliente puede acceder al detalle de una reserva. <br> - El cliente puede cancelar reservas que cumplan la política definida, cambiando su estado a “Cancelada”. |
+| Mockup               | HU006                                                                                                                                        |
+| Autor                | AlejandroBast                                                                                                                                |
+
+---
+
+### HU007 – Administración de habitaciones (admin)
+
+| Campo                | Detalle                                                                                                                                      |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Identificador        | HU007                                                                                                                                        |
+| Título               | Administración de habitaciones                                                                                                               |
+| Descripción          | Como administrador, quiero crear y actualizar habitaciones para mantener la información del catálogo del hotel al día.                      |
+| Criterios de aceptación | - El sistema permite crear nuevas habitaciones con nombre, tipo, capacidad, precio y descripción. <br> - El administrador puede editar los datos de una habitación existente. <br> - El administrador puede cambiar el estado de la habitación (Activa, Inactiva, Mantenimiento). <br> - El sistema valida que una habitación no se elimine si tiene reservas futuras asociadas (se puede marcar como Inactiva). |
+| Mockup               | HU007                                                                                                                                        |
+| Autor                | AlejandroBast                                                                                                                                |
+
+---
+
+### HU008 – Administración de reservas (admin)
+
+| Campo                | Detalle                                                                                                                                      |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Identificador        | HU008                                                                                                                                        |
+| Título               | Administración de reservas                                                                                                                   |
+| Descripción          | Como administrador, quiero consultar y actualizar las reservas para mantener el control operativo del hotel.                                |
+| Criterios de aceptación | - El sistema muestra un listado de todas las reservas con filtros por fecha, estado y habitación. <br> - El administrador puede cambiar el estado de una reserva a Confirmada, Cancelada o Completada. <br> - El sistema registra la fecha y usuario que realizan el cambio de estado. <br> - No se permite marcar como Completada una reserva cuya fecha de salida aún no haya ocurrido. |
+| Mockup               | HU008                                                                                                                                        |
+| Autor                | AlejandroBast                                                                                                                                |
 
 
-# Escenarios de Calidad
+# 3. Escenarios de Calidad
 
 
-# Mockups - Historias de Usuario
+
+
+
+
+
+
+
+
+# 4. Mockups - Historias de Usuario
