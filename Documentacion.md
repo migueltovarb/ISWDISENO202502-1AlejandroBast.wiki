@@ -212,10 +212,21 @@
 
 # 4. Mockups - Historias de Usuario
 ### HU001
+<img width="553" height="554" alt="image" src="https://github.com/user-attachments/assets/09fd89ed-30f9-4e22-a55e-42d44a7c8e6e" />
+
 ### HU002
+<img width="553" height="554" alt="image" src="https://github.com/user-attachments/assets/afb75f09-5fee-46ee-ae6d-8d7496b6d17b" />
+
 ### HU003
+<img width="1808" height="840" alt="image" src="https://github.com/user-attachments/assets/73000cc5-9251-490e-8995-c191684ad4f6" />
+
+
 ### HU004
+<img width="334" height="487" alt="image" src="https://github.com/user-attachments/assets/444566c1-eda2-4fdb-9a74-357961e68551" />
+
 ### HU005
+<img width="1791" height="697" alt="image" src="https://github.com/user-attachments/assets/617905f9-43bb-41e1-8364-07c6a531bcdf" />
+
 ### HU006
 ### HU007
 ### HU008
