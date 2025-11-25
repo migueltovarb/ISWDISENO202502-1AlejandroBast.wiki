@@ -1,4 +1,6 @@
 # User Story Map
+<img width="1435" height="849" alt="image" src="https://github.com/user-attachments/assets/22e7c45b-72db-472f-8737-00cdfd2f2b97" />
+
 
 
 # Driagrama de Contexto
