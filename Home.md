@@ -47,22 +47,7 @@ Para los administradores y el personal del hotel, SuitYa! incluye un panel inter
 
 ## 4. Arquitectura del sistema (simple)
 
-### 4.1. Frontend – React + TypeScript
-
-- Aplicación SPA con React.
-- Rutas principales:
-  - `/` – página de inicio y búsqueda.
-  - `/rooms` – listado de habitaciones disponibles.
-  - `/rooms/:id` – detalle de una habitación.
-  - `/login` y `/register` – autenticación.
-  - `/profile` – reservas del cliente.
-  - `/admin` – panel de administración.
-- Consume la API REST del backend usando JSON.
-- Manejo de sesión con token (por ejemplo, JWT) almacenado en el navegador.
-
----
-
-### 4.2. Backend – Java (API REST)
+### 4.1. Backend – Java (API REST)
 
 - Servicios REST para:
   - **Auth:** `/api/auth/login`, `/api/auth/register`
